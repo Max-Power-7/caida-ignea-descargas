@@ -1,8 +1,6 @@
 # Caída Ígnea · Descargas
 
-Battle royale en primera o tercera persona. Treinta supervivientes saltan sobre una isla volcánica o un valle navideño, saquean armas y pelean mientras la zona se cierra.
-
-Se juega solo, en dúo o en escuadra contra la IA, o con hasta 8 personas en red local o por Radmin VPN. En red, todos deben tener la misma versión.
+Battle royale en primera o tercera persona: treinta supervivientes saltan sobre una isla volcánica o un valle navideño, saquean armas y pelean mientras la zona se cierra. Solo, en dúo o en escuadra contra la IA, o con hasta 8 personas en red local. Si cae un compañero, lo reavivas en la tienda de rescate.
 
 **Descarga directa de la última versión:** https://github.com/Max-Power-7/caida-ignea-descargas/releases/latest/download/CaidaIgnea.exe
 
@@ -16,8 +14,8 @@ Este repositorio solo contiene las descargas (en [Releases](https://github.com/M
 
 ## Más juegos y proyectos
 
-Más creaciones del autor en **Pol Otaku**: https://pol-otaku.onrender.com/
+Este juego forma parte de **Pol Otaku**, la revista manga de un dev que no se toma tan en serio: https://pol-otaku.onrender.com/juegos/
 
 ## Créditos
 
-Idea y desarrollo: **Jean Paul Luna Flores**. Hecho con Godot y con ayuda de Claude Code; los modelos que participaron figuran en los créditos del propio juego. Música, sonidos y modelos originales, generados por código.
+Idea y desarrollo: **Jean Paul Luna Flores**. Hecho con Godot y con ayuda de Claude Code; los modelos que participaron figuran en los créditos del propio juego.
