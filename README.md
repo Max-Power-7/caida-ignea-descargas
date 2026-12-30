@@ -1,6 +1,6 @@
 # Caída Ígnea · Descargas
 
-Battle royale en primera o tercera persona: treinta supervivientes saltan sobre una isla volcánica o un valle navideño, saquean armas y pelean mientras la zona se cierra. Solo, en dúo o en escuadra contra la IA, o con hasta 8 personas en red local. Si cae un compañero, lo reavivas en la tienda de rescate.
+Battle royale en primera o tercera persona: treinta supervivientes saltan sobre un volcán, un desierto, un valle de dinosaurios o una ciudad en plena fiesta de Año Nuevo, saquean armas y pelean mientras la zona se cierra. Solo, en dúo o en escuadra contra la IA, o con hasta 8 personas en red local. Si cae un compañero, lo reavivas en la tienda de rescate. Los mapas de Navidad y Halloween son de temporada y vuelven cada año.
 
 **Descarga directa de la última versión:** https://github.com/Max-Power-7/caida-ignea-descargas/releases/latest/download/CaidaIgnea.exe
 
